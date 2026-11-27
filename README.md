@@ -4,7 +4,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F72585&center=true&vCenter=true&width=550&lines=Fullstack+Developer+%2B+AI+Workflows;3%2B+Years+Tech+Support+Experience;CompTIA+Security%2B+%26+A%2B+Certified;Cisco+%26+Networking+Specialist)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F72585&center=true&vCenter=true&width=550&lines=Fullstack+Developer+%2B+AI+Workflows;4%2B+Years+Tech+Support+Experience;CompTIA+Security%2B+%26+A%2B+Certified;Cisco+%26+Networking+Specialist)](https://git.io/typing-svg)
 
 </div>
 
